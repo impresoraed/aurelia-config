@@ -1,12 +1,12 @@
 {
- "build": 1795873769596,
- "juego": "1.1.90",
- "fecha": "2026-11-28T13:49:29.596Z",
+ "build": 1795910352858,
+ "juego": "1.1.91",
+ "fecha": "2026-11-28T23:59:12.858Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "875530c672d127d098783f7790fb9b22a612bdc2035867cf087c5c5531343fd9",
-   "len": 75345118
+   "sha": "118b2540ce9ac9600bdceb5e8ae96d475d5b581813a0cdaee1d57500490d91b5",
+   "len": 75358446
   },
   {
    "n": "logo.png",
@@ -30,6 +30,6 @@
   "sha": "9c35c3bd080a51ced8698573a31066f3813b79afc16e310e8da38da06c399c40",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "# ESCUDO DIVINO RENOVADO\nEl Escudo divino y el Escudo férreo ahora envuelven al personaje en una esfera de energía azul y violeta.\n\n# GUSANERAS\nYa no chocas contra escalones invisibles al ir pegado a los muros.\nEn los bordes de abajo puedes acercarte hasta el filo: el muro te tapa los pies como si estuvieras detrás.\nLos nombres se tapan con los muros igual que el personaje, sin desaparecer de golpe.",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1795873769596/"
+ "notas": "# RANGOS DE FACCIÓN\nSi eres élite de tu facción, cada 100 personajes matados subes de rango, hasta 16 rangos y 2.300 muertes.\nCada facción tiene los suyos: Sagrada (Imperio), Milicia (República) y Caótica (Renegados).\nTu rango sale cuando alguien te clica. Todos los rangos, en Más → Información → Rangos.\n\n# ARREGLOS\nEl Castigador sale en el mapa donde está de verdad, igual para todos los jugadores.\nLa entrada de Gusaneras ya no baja los FPS.\nAhora ves bien los hechizos que lanzan otros jugadores, también el Escudo divino.\nLa esfera del Escudo divino baja un poco y tapa mejor las piernas.",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1795910352858/"
 }
