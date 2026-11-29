@@ -1,12 +1,12 @@
 {
- "build": 1795910352858,
- "juego": "1.1.91",
- "fecha": "2026-11-28T23:59:12.858Z",
+ "build": 1795978750092,
+ "juego": "1.1.92",
+ "fecha": "2026-11-29T18:59:10.092Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "118b2540ce9ac9600bdceb5e8ae96d475d5b581813a0cdaee1d57500490d91b5",
-   "len": 75358446
+   "sha": "7456a76c099b88a111fbedcef9a0bed1896cf7642eed452da7165c678e368ca4",
+   "len": 126784273
   },
   {
    "n": "logo.png",
@@ -30,6 +30,6 @@
   "sha": "9c35c3bd080a51ced8698573a31066f3813b79afc16e310e8da38da06c399c40",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "# RANGOS DE FACCIÓN\nSi eres élite de tu facción, cada 100 personajes matados subes de rango, hasta 16 rangos y 2.300 muertes.\nCada facción tiene los suyos: Sagrada (Imperio), Milicia (República) y Caótica (Renegados).\nTu rango sale cuando alguien te clica. Todos los rangos, en Más → Información → Rangos.\n\n# ARREGLOS\nEl Castigador sale en el mapa donde está de verdad, igual para todos los jugadores.\nLa entrada de Gusaneras ya no baja los FPS.\nAhora ves bien los hechizos que lanzan otros jugadores, también el Escudo divino.\nLa esfera del Escudo divino baja un poco y tapa mejor las piernas.",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1795910352858/"
+ "notas": "# NUEVA CUEVA: LA GUARIDA CANÍBAL\nEn la sabana se abre una guarida tribal llena de tótems, barricadas y calaveras. Dentro te esperan:\n- El Castigador, señor de la guarida, sobre sus alfombras.\n- Aprendices Castigador que patrullan la cueva.\n- Gran Cíclope: nivel 50, más oscuro y mucho más fuerte que sus parientes.\n- Guerrero Goblin: nivel 60, con su lanza y su máscara de hueso.\n\n# MEJORAS\n- Al hacer clic en un personaje ves su rango de facción.\n- Las vallas, columnas y barricadas de las cuevas bloquean mejor el paso.",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1795978750092/"
 }
