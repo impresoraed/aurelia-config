@@ -1,12 +1,12 @@
 {
- "build": 1795979080653,
- "juego": "1.1.93",
- "fecha": "2026-11-29T19:04:40.653Z",
+ "build": 1796056772820,
+ "juego": "1.1.94",
+ "fecha": "2026-11-30T16:39:32.820Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "97a24bdb01957d2294bb5b5c7d7d477f1331f4a30d3f2f672eb100e3dc160b70",
-   "len": 132897872
+   "sha": "edd7cdba4bf815df1161d7bc927feb7d8a506373c7709f2bff982d92b575a37d",
+   "len": 132917449
   },
   {
    "n": "logo.png",
@@ -22,14 +22,14 @@
  "datos": {
   "n": "datos_parche.pak",
   "idx": "datos_parche.idx.json",
-  "sha": "e963cee23e5efaa971fced8aa756b52182141f419da78d3de766bcc6669a3cb0",
-  "len": 528752840,
+  "sha": "08890704884b5e7c0ee42e4dea9eddf03f5db3418c8b4bdcfa6ecf62e8d03271",
+  "len": 541388117,
   "cuantas": 7126
  },
  "servidor": {
   "sha": "9c35c3bd080a51ced8698573a31066f3813b79afc16e310e8da38da06c399c40",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "# ARMADURAS NUEVAS\nLas armaduras de nivel cambian de aspecto: cuero, cota de mallas, mitril y la armadura roja de nivel máximo, cada una con el color de tu facción (Imperio azul, República naranja, Caos rojo).\nTambién llegan conjuntos únicos: Vigilia Amatista, Estandarte Carmesí, Wyrm Carmesí, Arcano Esmeralda y Marea Zafiro.",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1795979080653/"
+ "notas": "# MEJORAS\nLos escudos de los conjuntos nuevos van más pegados al cuerpo, también de espaldas.\nEn las cuevas ya no se camina por encima de la piedra de los muros de abajo, ni tú ni los bichos.\nDentro de la Guarida Caníbal, el minimapa marca la salida.\nEl cartel de la Guarida Caníbal ya no se atraviesa.",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1796056772820/"
 }
