@@ -1,12 +1,12 @@
 {
- "build": 1796056772820,
- "juego": "1.1.94",
- "fecha": "2026-11-30T16:39:32.820Z",
+ "build": 1796149407247,
+ "juego": "1.1.95",
+ "fecha": "2026-12-01T18:23:27.247Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "edd7cdba4bf815df1161d7bc927feb7d8a506373c7709f2bff982d92b575a37d",
-   "len": 132917449
+   "sha": "3e74a8fc20f314c601e9e3d60d97afaafde18539534f83238e39791d1c6c71b4",
+   "len": 132926887
   },
   {
    "n": "logo.png",
@@ -22,14 +22,14 @@
  "datos": {
   "n": "datos_parche.pak",
   "idx": "datos_parche.idx.json",
-  "sha": "08890704884b5e7c0ee42e4dea9eddf03f5db3418c8b4bdcfa6ecf62e8d03271",
-  "len": 541388117,
+  "sha": "88d1e034bfcdcfdc724c70d0fc3cc413cf2029f43434ddfbea7301953b3fd367",
+  "len": 557742532,
   "cuantas": 7126
  },
  "servidor": {
   "sha": "9c35c3bd080a51ced8698573a31066f3813b79afc16e310e8da38da06c399c40",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "# MEJORAS\nLos escudos de los conjuntos nuevos van más pegados al cuerpo, también de espaldas.\nEn las cuevas ya no se camina por encima de la piedra de los muros de abajo, ni tú ni los bichos.\nDentro de la Guarida Caníbal, el minimapa marca la salida.\nEl cartel de la Guarida Caníbal ya no se atraviesa.",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1796056772820/"
+ "notas": "# MEJORAS EN LAS ARMADURAS\n- Los escudos van más pegados al brazo: ya no se meten en el cuerpo al andar ni de espaldas.\n- La celada de mitril (nivel 3) cubre toda la cabeza: ya no asoma el pelo por debajo.",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1796149407247/"
 }
