@@ -1,12 +1,12 @@
 {
- "build": 1797077551150,
- "juego": "1.1.97",
- "fecha": "2026-12-12T12:12:31.150Z",
+ "build": 1797080541874,
+ "juego": "1.1.98",
+ "fecha": "2026-12-12T13:02:21.874Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "5e26d6be7da448d321633f0e3a0aff0c6b45c3e5fed1c2e769b3d14c34912818",
-   "len": 162437707
+   "sha": "c4bf8deadabdc410f56f0bd5face02af9b26b38a7777ad97fa4b77e04380f147",
+   "len": 162438130
   },
   {
    "n": "logo.png",
@@ -30,6 +30,6 @@
   "sha": "9c35c3bd080a51ced8698573a31066f3813b79afc16e310e8da38da06c399c40",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "# HECHIZOS NUEVOS PARA TODAS LAS CLASES\nMago: 30 hechizos. Nigromante: 30. Paladín, cazador y guerrero: 20 cada uno. Iconos y efectos nuevos para todos, también para los de siempre.\nLos hechizos nuevos se aprenden del nivel 12 al 48.\n# MÁS COSAS\n- Lanzamiento más rápido: los hechizos de área golpean casi al momento.\n- Cazador y guerrero: los hechizos fuertes gastan mucha más energía. Lo que destaca es el golpe básico.\n- Lista de Conjuros más cómoda: solo se desplaza la lista.\n- Iconos de la barra más grandes.\n- Logo nuevo.",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1797077551150/"
+ "notas": "# ARREGLO\r\n- Los hechizos de los demás jugadores ya se ven siempre (antes, los que gastan mucha energía o maná a veces no salían en tu pantalla).",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1797080541874/"
 }
