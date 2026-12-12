@@ -1,22 +1,22 @@
 {
- "build": 1796151291917,
- "juego": "1.1.96",
- "fecha": "2026-12-01T18:54:51.917Z",
+ "build": 1797077551150,
+ "juego": "1.1.97",
+ "fecha": "2026-12-12T12:12:31.150Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "884107dea62b2bcee03e9eb75ed1bfc3318fe6d14ccb63434fee038249775666",
-   "len": 132926887
+   "sha": "5e26d6be7da448d321633f0e3a0aff0c6b45c3e5fed1c2e769b3d14c34912818",
+   "len": 162437707
   },
   {
    "n": "logo.png",
-   "sha": "219e747956bce433ecc1f6692bd2a13862e79776c3925e8385e2094e14d4f023",
-   "len": 1267806
+   "sha": "97c90af157b3ce5390f6cef45d5e12f6f183e3ac243801c62a9bef1f0f30e8cd",
+   "len": 1611436
   },
   {
    "n": "icon.png",
-   "sha": "89e44c9638ff58cd469be9ca9e19cb902b909885a009e3d3854c36a0ad61784a",
-   "len": 297500
+   "sha": "bd1009cb0c43a3e1fa4e73dee36500a5cbd8a5cd97c3f7ea52aded9b94f27fbd",
+   "len": 449153
   }
  ],
  "datos": {
@@ -30,6 +30,6 @@
   "sha": "9c35c3bd080a51ced8698573a31066f3813b79afc16e310e8da38da06c399c40",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "# ESCUDOS\n- Los escudos vuelven a llevarse como antes: pegados al antebrazo, de cara y a su tamaño.",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1796151291917/"
+ "notas": "# HECHIZOS NUEVOS PARA TODAS LAS CLASES\nMago: 30 hechizos. Nigromante: 30. Paladín, cazador y guerrero: 20 cada uno. Iconos y efectos nuevos para todos, también para los de siempre.\nLos hechizos nuevos se aprenden del nivel 12 al 48.\n# MÁS COSAS\n- Lanzamiento más rápido: los hechizos de área golpean casi al momento.\n- Cazador y guerrero: los hechizos fuertes gastan mucha más energía. Lo que destaca es el golpe básico.\n- Lista de Conjuros más cómoda: solo se desplaza la lista.\n- Iconos de la barra más grandes.\n- Logo nuevo.",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1797077551150/"
 }
