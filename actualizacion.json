@@ -1,12 +1,12 @@
 {
- "build": 1797183728708,
- "juego": "1.1.99",
- "fecha": "2026-12-13T17:42:08.708Z",
+ "build": 1797197118570,
+ "juego": "1.1.100",
+ "fecha": "2026-12-13T21:25:18.570Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "84f68c9fe78dd38f0265dbe0f0372bb747e19a53dc49530450436f37bc9e1951",
-   "len": 162908635
+   "sha": "8755c534ff05cd186e48495f4300c93825793340f2d53facb4bac1f6ccfd2288",
+   "len": 172249591
   },
   {
    "n": "logo.png",
@@ -30,6 +30,6 @@
   "sha": "9c35c3bd080a51ced8698573a31066f3813b79afc16e310e8da38da06c399c40",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "# HECHIZOS DEL MAGO RENOVADOS\n- El mago aprende sus hechizos por niveles: Bola de fuego, Nova de hielo y Prisión de hielo al empezar; Descarga, Lanza de hielo y Marca arcana del 15 al 25; Misil arcano, Tormenta de fuego y Explosión arcana del 25 al 35; Muro de fuego y Tormenta eléctrica del 35 al 42; y el resto del 42 al 50.\n- Nuevo hechizo más poderoso del mago: Juicio del Archimago (nivel 50). Le siguen Ruptura dimensional y Apocalipsis.\n- Apocalipsis renovado: nuevo icono y nueva columna de energía morada que cae del cielo, de un solo golpe.\n- Nova de hielo se lanza ahora en el punto del cursor y pega más fuerte a los monstruos.\n- Prisión de hielo paraliza 15 segundos y se puede volver a lanzar antes de que acabe para empezar otra vez la cuenta.\n- Rayo encadenado pasa al nivel 47, ideal para monstruos agrupados. Vórtice gravitatorio pasa al nivel 43.\n- El mago ya no tiene Parpadeo, Disipar magia, Escudo arcano ni Onda expansiva. La Onda expansiva pasa al guerrero (nivel 30).\n- Coste de maná y daño entre jugadores revisados: los hechizos fuertes cuestan mucho más maná.\n# HECHIZOS PARA TODOS\n- Los hechizos de ataque solo se lanzan si apuntas a un enemigo: ya no se pueden tirar al aire ni al agua.\n- El efecto de un hechizo sigue al enemigo golpeado aunque se mueva.\n- Invisibilidad del guerrero y del cazador: cuesta 220 de vida en vez de energía.\n- Tienda de hechizos: al comprar uno, la lista ya no vuelve arriba.\n# ORBES Y AMULETOS\n- Los orbes ahora tienen poder solo con llevarlos en la mochila: magma = energía infinita, sombras = maná infinito, esmeralda = vida siempre llena. Son muy difíciles de conseguir y se caen al morir.\n- Tres amuletos nuevos para engarzar: Vitalidad, Manantial y Vigor (recuperas vida, maná o energía más rápido: 5 %, 10 % o 20 % según la rareza).",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1797183728708/"
+ "notas": "# SONIDOS DE LOS HECHIZOS\n- Todos los hechizos de todas las clases tienen su propio sonido al lanzarlos y al impactar: fuego, hielo, rayos, luz sagrada, almas, flechas, gritos de guerra...\n- Cada hechizo suena distinto y no se repite ninguno; los de varios golpes suenan en cada golpe.\n# PUNTERÍA\n- Los hechizos y flechas de ataque hay que lanzarlos justo encima del cuerpo del enemigo: si apuntas al lado, no salen.\n- Los hechizos de zona caen a los pies del enemigo al que apuntas y dañan también a los de su alrededor.\n- Apocalipsis ahora golpea a un solo enemigo.\n# POCIONES\n- Al mantener pulsada la tecla, las pociones se toman un 30 % más rápido.",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1797197118570/"
 }
