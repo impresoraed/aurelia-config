@@ -1,12 +1,12 @@
 {
- "build": 1797197118570,
- "juego": "1.1.100",
- "fecha": "2026-12-13T21:25:18.570Z",
+ "build": 1797364992619,
+ "juego": "1.1.101",
+ "fecha": "2026-12-15T20:03:12.619Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "8755c534ff05cd186e48495f4300c93825793340f2d53facb4bac1f6ccfd2288",
-   "len": 172249591
+   "sha": "cc51f9114985bdda02683117bce256dc8d680e5fb65427794c35d4b81a42f98f",
+   "len": 172462062
   },
   {
    "n": "logo.png",
@@ -30,6 +30,6 @@
   "sha": "9c35c3bd080a51ced8698573a31066f3813b79afc16e310e8da38da06c399c40",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "# SONIDOS DE LOS HECHIZOS\n- Todos los hechizos de todas las clases tienen su propio sonido al lanzarlos y al impactar: fuego, hielo, rayos, luz sagrada, almas, flechas, gritos de guerra...\n- Cada hechizo suena distinto y no se repite ninguno; los de varios golpes suenan en cada golpe.\n# PUNTERÍA\n- Los hechizos y flechas de ataque hay que lanzarlos justo encima del cuerpo del enemigo: si apuntas al lado, no salen.\n- Los hechizos de zona caen a los pies del enemigo al que apuntas y dañan también a los de su alrededor.\n- Apocalipsis ahora golpea a un solo enemigo.\n# POCIONES\n- Al mantener pulsada la tecla, las pociones se toman un 30 % más rápido.",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1797197118570/"
+ "notas": "# PRUEBA: MOVIMIENTO EN 4 DIRECCIONES\n- Tu personaje y todos los bichos se mueven solo arriba, abajo, izquierda y derecha. Es una prueba para ver si el combate se nota más preciso: contadnos qué os parece.",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1797364992619/"
 }
