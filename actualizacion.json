@@ -1,12 +1,12 @@
 {
- "build": 1797364992619,
- "juego": "1.1.101",
- "fecha": "2026-12-15T20:03:12.619Z",
+ "build": 1797365268131,
+ "juego": "1.1.102",
+ "fecha": "2026-12-15T20:07:48.131Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "cc51f9114985bdda02683117bce256dc8d680e5fb65427794c35d4b81a42f98f",
-   "len": 172462062
+   "sha": "2b0b8393e77dd58c955fa49bfe45511ed3dfd55b0dac975fb433e14a80405313",
+   "len": 172462574
   },
   {
    "n": "logo.png",
@@ -30,6 +30,6 @@
   "sha": "9c35c3bd080a51ced8698573a31066f3813b79afc16e310e8da38da06c399c40",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "# PRUEBA: MOVIMIENTO EN 4 DIRECCIONES\n- Tu personaje y todos los bichos se mueven solo arriba, abajo, izquierda y derecha. Es una prueba para ver si el combate se nota más preciso: contadnos qué os parece.",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1797364992619/"
+ "notas": "# ARREGLO: MOVIMIENTO EN 4 DIRECCIONES\n- Al andar, tu personaje y los bichos miran hacia donde avanzan (antes caminaban de lado). Quietos o pegando, también miran solo arriba, abajo, izquierda o derecha.",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1797365268131/"
 }
