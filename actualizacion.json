@@ -1,12 +1,12 @@
 {
- "build": 1797677299377,
- "juego": "1.1.104",
- "fecha": "2026-12-19T10:48:19.377Z",
+ "build": 1797762447247,
+ "juego": "1.1.105",
+ "fecha": "2026-12-20T10:27:27.247Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "8afea85598b95365c9e386d447a3d0532e56ad8ba0ffdc0fa96c27fe9a87c1dc",
-   "len": 172488445
+   "sha": "cfbe8a150d0bfaf6389171883e01ffd3eb36f1593b0cf7a76b7ef9b5165bc4ed",
+   "len": 172489525
   },
   {
    "n": "logo.png",
@@ -30,6 +30,6 @@
   "sha": "9c35c3bd080a51ced8698573a31066f3813b79afc16e310e8da38da06c399c40",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "# ARREGLOS\n- Ya se puede salir de Gusaneras por su entrada.\n- Minimapa y mapa más nítidos: costas sin pixelar y ciudades sin trozos grises o negros (la primera vez tarda unos minutos en completarse solo).\n- El minimapa ya no asoma por fuera del marco dorado. Abajo a la izquierda sale el número de parcela.\n- Túnicas de lino sin manchas oscuras (el color de la piel se colaba en la tela).\n- «…» encima de la cabeza mientras alguien escribe en el chat.\n- En el chat: «X te ha quitado N puntos de vida» y «X te ha matado».\n- Las peleas de otros se oyen según la distancia.\n- Mago: sus hechizos dañan solo al enemigo apuntado, salvo Rayo encadenado y Lluvia de meteoritos.\n- Prisión de hielo: el efecto se va y el enemigo sigue congelado. Fuera las marcas viejas de Inmovilizar y Ralentizar.\n- Personaje nuevo: 3000 pociones rojas y 5000 azules (guerrero y cazador, sin azules).\n- Los cofres de las cuevas van a la mochila; se abren con doble clic.\n- Grupo: la experiencia se reparte aunque no veas a los demás del grupo.",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1797677299377/"
+ "notas": "# ARREGLOS\n- El amuleto engarzado vuelve a verse en la esquina del icono de armas, armaduras, escudos y cascos.\n- Minimapa y mapa grande: fuera el recuadro de otro color en el suelo de las ciudades (la primera vez tarda unos minutos en completarse solo).\n- El número de parcela pasa abajo a la derecha del minimapa.",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1797762447247/"
 }
