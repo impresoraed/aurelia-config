@@ -1,12 +1,12 @@
 {
- "build": 1797762447247,
- "juego": "1.1.105",
- "fecha": "2026-12-20T10:27:27.247Z",
+ "build": 1797974316245,
+ "juego": "1.1.106",
+ "fecha": "2026-12-22T21:18:36.245Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "cfbe8a150d0bfaf6389171883e01ffd3eb36f1593b0cf7a76b7ef9b5165bc4ed",
-   "len": 172489525
+   "sha": "8146ce729466610fee6cb211c2b96cef893003ea17a5e899ac9567f7a1596589",
+   "len": 173961133
   },
   {
    "n": "logo.png",
@@ -30,6 +30,6 @@
   "sha": "9c35c3bd080a51ced8698573a31066f3813b79afc16e310e8da38da06c399c40",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "# ARREGLOS\n- El amuleto engarzado vuelve a verse en la esquina del icono de armas, armaduras, escudos y cascos.\n- Minimapa y mapa grande: fuera el recuadro de otro color en el suelo de las ciudades (la primera vez tarda unos minutos en completarse solo).\n- El número de parcela pasa abajo a la derecha del minimapa.",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1797762447247/"
+ "notas": "¡Nueva actualización, aventureros!\n\n# 🌾 LA SABANA RENACE\n· Suelo nuevo en toda la sabana, con sus caminos de tierra.\n· Playas de arena nuevas y costas más suaves, sin tantos entrantes.\n· Plantas nuevas de sabana al pie de los árboles y por la hierba.\n· Fuera los arbustos, troncos y tocones viejos de todo el mapa.\n\n# ⚔ COMBATE MÁS SÓLIDO\n· Cada personaje y cada bicho ocupa una base en el suelo: ya no te quedas enganchado en cosas invisibles.\n· Puedes pasar por detrás de los bichos grandes a la altura de sus pies.\n· En los árboles solo choca el tronco.\n· Un toque de tecla = un paso completo.\n· Los bichos que atacan de lejos ya no retroceden: se quedan lanzándote hechizos.\n· Los hechizos de los bichos van a por su blanco.\n\n# 🗺 MINIMAPA\n· El minimapa se completa mucho antes, empezando por donde estás.\n\n¡Nos vemos en Aurelia!",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1797974316245/"
 }
