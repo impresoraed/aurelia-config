@@ -1,12 +1,12 @@
 {
- "build": 1798132773501,
- "juego": "1.1.107",
- "fecha": "2026-12-24T17:19:33.501Z",
+ "build": 1798398776555,
+ "juego": "1.1.108",
+ "fecha": "2026-12-27T19:12:56.555Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "d79204358ea4a8745480df7fc33f0dc345063fba5907d6ccf12793d60bd186c8",
-   "len": 173963222
+   "sha": "45f4fca3b8bcdbfd9f44e41a1a1eac56241032b39b30cb1e4a533b7d93e86cea",
+   "len": 180008596
   },
   {
    "n": "logo.png",
@@ -30,6 +30,6 @@
   "sha": "9c35c3bd080a51ced8698573a31066f3813b79afc16e310e8da38da06c399c40",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "¡Nueva actualización, aventureros!\n\n# 🗺 MAPA AL DÍA\n· El minimapa y el mapa grande ya enseñan la sabana nueva entera (suelo, caminos, playas y costa) desde que entras, sin tener que pasar por ella.\n· La primera vez que entres el mapa tardará unos segundos en prepararse.\n\n¡Nos vemos en Aurelia!",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798132773501/"
+ "notas": "¡Nueva actualización, aventureros!\n\n# 🌲 UN MAPA RENOVADO\n· El Bosque Imperial y el Bosque Encantado estrenan suelo, más oscuro y mágico.\n· Caminos más naturales y nuevos acantilados que separan la hierba del desierto.\n· El sur es ahora un gran desierto, con cactus, arbustos y árboles secos. Cenizal se alza en medio de la arena, con sus calles a plena luz.\n· El norte cambia: el Bosque Encantado crece en la isla del noreste y Puerto Hielo es una isla mucho más grande.\n· Costas suaves en todo el mundo.\n\n# ❄ LA ISLA DE LA NIEVE\n· Nieve nueva, con escarcha y hielo agrietado.\n· Pinos, abetos y árboles secos nuevos, con ventisqueros al pie.\n· Montículos de nieve, piedras nevadas y arbustos helados por toda la isla.\n\n# 🔥 MAGO Y TIENDA DE HECHIZOS\n· El mago aprende antes varios hechizos: Lanza al nivel 8, Descarga al 15, Misil al 20 y Tormenta de fuego al 25. El Vórtice pega más fuerte.\n· La tienda de hechizos va ordenada por tramos de nivel.\n\n# 🛠 ARREGLOS\n· Ya no se ven las juntas finas entre trozos del suelo.\n· El marco del inventario ya no tiene cortes bajo los botones.\n\n¡Nos vemos en Aurelia!",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798398776555/"
 }
