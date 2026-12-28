@@ -1,12 +1,12 @@
 {
- "build": 1798493348013,
- "juego": "1.1.109",
- "fecha": "2026-12-28T21:29:08.013Z",
+ "build": 1798500774843,
+ "juego": "1.1.110",
+ "fecha": "2026-12-28T23:32:54.843Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "2c98b73de2952617bc8641d30b3abf53b9eaaf682f170e2eb03546d4d37f621c",
-   "len": 233336480
+   "sha": "ea1fe1df0d793712a85e38473d34f1274a93bcd8a374ba079477561dfcf1a326",
+   "len": 233330493
   },
   {
    "n": "logo.png",
@@ -27,9 +27,9 @@
   "cuantas": 7126
  },
  "servidor": {
-  "sha": "4b4f146cc262ad87d3b70a6f13b9bb74611200bc84f5036becc71644187cd5d1",
+  "sha": "b38664316aa153db15c12632ef8509a86f05d19ecbdb7b2c7a01a7da51159bbf",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "¡Nueva actualización, aventureros!\n\n# 🗺 UN MUNDO MUCHO MÁS GRANDE\n· El mapa crece por los cuatro lados: ahora son 288 parcelas, con tierras nuevas de nieve, hierba, bosque mágico, sabana y desierto.\n· La primera vez que entréis se prepara el suelo nuevo: puede tardar unos minutos, y solo ocurre una vez.\n\n# 🏰 CUATRO CIUDADES NUEVAS\n· Aurelia, Cenizal, Xegaz y Libertas cambian de sitio y se han hecho enteras de nuevo: calles, plazas, casas, puertos y murallas, cada una con el estilo de su tierra.\n· Se entra en las tiendas: buscad las puertas abiertas con el cartel encima.\n\n# 🏘 PUEBLOS NUEVOS\n· Escarcha, Cruce Sur, Piedragris, Valdorada, Humonegro, Pozoseco y Puerto Hielo estrenan casas y decoración.\n\n# 🧭 MINIMAPA Y MAPA\n· El minimapa se ve nítido y enseña las ciudades tal como son.\n· Doble clic en una parcela del mapa grande para ver su plano. Con las flechas se pasa a las de al lado.\n\n# 🛠 ARREGLOS\n· Lo que tiráis al suelo se guarda mejor en el servidor y lo ven todos.\n· Los jefes muertos siguen muertos hasta que les toca reaparecer, aunque se reinicie el servidor.\n· Las flechas de las torres salen de lo alto.\n\n¡Nos vemos en Aurelia!",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798493348013/"
+ "notas": "¡Nueva actualización, aventureros!\n\n# 🏰 CIUDADES MEJOR COLOCADAS\n· Aurelia y Libertas: farolas, bancos, estatuas, plantas y adornos recolocados uno a uno.\n· La base de las casas queda mejor asentada en el suelo.\n· Retoques en las murallas de Libertas y Cenizal.\n\n# ✨ UN MUNDO QUE CAMBIA EN DIRECTO\n· Desde ahora los administradores pueden mover la decoración mientras juegan, y lo veis todos al momento.",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798500774843/"
 }
