@@ -1,12 +1,12 @@
 {
- "build": 1798398776555,
- "juego": "1.1.108",
- "fecha": "2026-12-27T19:12:56.555Z",
+ "build": 1798493348013,
+ "juego": "1.1.109",
+ "fecha": "2026-12-28T21:29:08.013Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "45f4fca3b8bcdbfd9f44e41a1a1eac56241032b39b30cb1e4a533b7d93e86cea",
-   "len": 180008596
+   "sha": "2c98b73de2952617bc8641d30b3abf53b9eaaf682f170e2eb03546d4d37f621c",
+   "len": 233336480
   },
   {
    "n": "logo.png",
@@ -27,9 +27,9 @@
   "cuantas": 7126
  },
  "servidor": {
-  "sha": "9c35c3bd080a51ced8698573a31066f3813b79afc16e310e8da38da06c399c40",
+  "sha": "4b4f146cc262ad87d3b70a6f13b9bb74611200bc84f5036becc71644187cd5d1",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "¡Nueva actualización, aventureros!\n\n# 🌲 UN MAPA RENOVADO\n· El Bosque Imperial y el Bosque Encantado estrenan suelo, más oscuro y mágico.\n· Caminos más naturales y nuevos acantilados que separan la hierba del desierto.\n· El sur es ahora un gran desierto, con cactus, arbustos y árboles secos. Cenizal se alza en medio de la arena, con sus calles a plena luz.\n· El norte cambia: el Bosque Encantado crece en la isla del noreste y Puerto Hielo es una isla mucho más grande.\n· Costas suaves en todo el mundo.\n\n# ❄ LA ISLA DE LA NIEVE\n· Nieve nueva, con escarcha y hielo agrietado.\n· Pinos, abetos y árboles secos nuevos, con ventisqueros al pie.\n· Montículos de nieve, piedras nevadas y arbustos helados por toda la isla.\n\n# 🔥 MAGO Y TIENDA DE HECHIZOS\n· El mago aprende antes varios hechizos: Lanza al nivel 8, Descarga al 15, Misil al 20 y Tormenta de fuego al 25. El Vórtice pega más fuerte.\n· La tienda de hechizos va ordenada por tramos de nivel.\n\n# 🛠 ARREGLOS\n· Ya no se ven las juntas finas entre trozos del suelo.\n· El marco del inventario ya no tiene cortes bajo los botones.\n\n¡Nos vemos en Aurelia!",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798398776555/"
+ "notas": "¡Nueva actualización, aventureros!\n\n# 🗺 UN MUNDO MUCHO MÁS GRANDE\n· El mapa crece por los cuatro lados: ahora son 288 parcelas, con tierras nuevas de nieve, hierba, bosque mágico, sabana y desierto.\n· La primera vez que entréis se prepara el suelo nuevo: puede tardar unos minutos, y solo ocurre una vez.\n\n# 🏰 CUATRO CIUDADES NUEVAS\n· Aurelia, Cenizal, Xegaz y Libertas cambian de sitio y se han hecho enteras de nuevo: calles, plazas, casas, puertos y murallas, cada una con el estilo de su tierra.\n· Se entra en las tiendas: buscad las puertas abiertas con el cartel encima.\n\n# 🏘 PUEBLOS NUEVOS\n· Escarcha, Cruce Sur, Piedragris, Valdorada, Humonegro, Pozoseco y Puerto Hielo estrenan casas y decoración.\n\n# 🧭 MINIMAPA Y MAPA\n· El minimapa se ve nítido y enseña las ciudades tal como son.\n· Doble clic en una parcela del mapa grande para ver su plano. Con las flechas se pasa a las de al lado.\n\n# 🛠 ARREGLOS\n· Lo que tiráis al suelo se guarda mejor en el servidor y lo ven todos.\n· Los jefes muertos siguen muertos hasta que les toca reaparecer, aunque se reinicie el servidor.\n· Las flechas de las torres salen de lo alto.\n\n¡Nos vemos en Aurelia!",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798493348013/"
 }
