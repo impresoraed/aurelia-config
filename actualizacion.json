@@ -1,12 +1,12 @@
 {
- "build": 1798537013262,
- "juego": "1.1.111",
- "fecha": "2026-12-29T09:36:53.262Z",
+ "build": 1798555880378,
+ "juego": "1.1.112",
+ "fecha": "2026-12-29T14:51:20.378Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "78ede85e59d4d7be67c334e8863a0aad1ff111cd0a111e79ab0db2b683ba2058",
-   "len": 236668187
+   "sha": "b150411709f5fda6c551f32d67d7c2b968dad21bee54bad8cca94c3145c66309",
+   "len": 239200628
   },
   {
    "n": "logo.png",
@@ -22,14 +22,14 @@
  "datos": {
   "n": "datos_parche.pak",
   "idx": "datos_parche.idx.json",
-  "sha": "218bee8fd9e4fab3b2ca8ff79070b7164e2cb2c4867c2773f9c4a3154e79faa5",
-  "len": 566551316,
-  "cuantas": 7126
+  "sha": "843ff2a81dff54f6fc9928accd0c5baa6587a8cc2a2fa98b998b7800a6c19f52",
+  "len": 576256701,
+  "cuantas": 7256
  },
  "servidor": {
   "sha": "b38664316aa153db15c12632ef8509a86f05d19ecbdb7b2c7a01a7da51159bbf",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "¡Nueva actualización, aventureros!\n\n# 🧙 NUEVOS HABITANTES\n· Vendedores, banqueros, comandantes y maestros con aspecto nuevo, cada uno vestido según su ciudad o su pueblo.\n\n# 🪧 BIENVENIDOS A CASA\n· Cada ciudad y cada pueblo tiene un cartel con su nombre en la entrada.\n· Al llegar a una zona segura, el juego te da la bienvenida.\n· La Botica pasa a llamarse Alquimia.\n\n# 🌵 UN DESIERTO MÁS VIVO\n· Cactus, arbustos y plantas por todo el desierto, también en el mapa y el minimapa.\n\n# 🛠 ARREGLOS\n· Corregidos los cortes del suelo en Escarcha y Piedragris.\n· Vallas, plantas y rocas chocan donde se ven.\n· Mejor aspecto de las decoraciones, sin sombras extrañas.\n· La primera vez, el mapa tarda unos minutos en completarse mientras juegas.",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798537013262/"
+ "notas": "¡Nueva actualización, aventureros!\n\n# 🌊 UN MAR DE VERDAD\n· Agua totalmente nueva en todo el mundo: oleaje vivo y espuma en las playas.\n· También en el minimapa y en el mapa grande.\n\n# ⛵ TRES BARCAS NUEVAS\n· Barca de remos, canoa con cabeza de águila y balsa con calavera, a la venta en todos los barqueros por 100.000 de oro.\n· Cada una es un objeto de tu mochila con su propio aspecto: se puede vender, cambiar o regalar.\n· Si llevas varias, doble clic en la que quieras usar. Los demás jugadores ven la tuya.\n· Todas van igual de rápido: solo cambia su aspecto.\n· Tu personaje navega sentado, y la barca se mece con las olas y deja estela.\n\n# 🛠 A TENER EN CUENTA\n· Esta actualización pesa más de lo normal. Si al principio ves a tu personaje de pie en la barca, espera unos minutos o vuelve a abrir el juego.",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798555880378/"
 }
