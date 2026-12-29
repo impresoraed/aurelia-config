@@ -1,12 +1,12 @@
 {
- "build": 1798500774843,
- "juego": "1.1.110",
- "fecha": "2026-12-28T23:32:54.843Z",
+ "build": 1798537013262,
+ "juego": "1.1.111",
+ "fecha": "2026-12-29T09:36:53.262Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "ea1fe1df0d793712a85e38473d34f1274a93bcd8a374ba079477561dfcf1a326",
-   "len": 233330493
+   "sha": "78ede85e59d4d7be67c334e8863a0aad1ff111cd0a111e79ab0db2b683ba2058",
+   "len": 236668187
   },
   {
    "n": "logo.png",
@@ -30,6 +30,6 @@
   "sha": "b38664316aa153db15c12632ef8509a86f05d19ecbdb7b2c7a01a7da51159bbf",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "¡Nueva actualización, aventureros!\n\n# 🏰 CIUDADES MEJOR COLOCADAS\n· Aurelia y Libertas: farolas, bancos, estatuas, plantas y adornos recolocados uno a uno.\n· La base de las casas queda mejor asentada en el suelo.\n· Retoques en las murallas de Libertas y Cenizal.\n\n# ✨ UN MUNDO QUE CAMBIA EN DIRECTO\n· Desde ahora los administradores pueden mover la decoración mientras juegan, y lo veis todos al momento.",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798500774843/"
+ "notas": "¡Nueva actualización, aventureros!\n\n# 🧙 NUEVOS HABITANTES\n· Vendedores, banqueros, comandantes y maestros con aspecto nuevo, cada uno vestido según su ciudad o su pueblo.\n\n# 🪧 BIENVENIDOS A CASA\n· Cada ciudad y cada pueblo tiene un cartel con su nombre en la entrada.\n· Al llegar a una zona segura, el juego te da la bienvenida.\n· La Botica pasa a llamarse Alquimia.\n\n# 🌵 UN DESIERTO MÁS VIVO\n· Cactus, arbustos y plantas por todo el desierto, también en el mapa y el minimapa.\n\n# 🛠 ARREGLOS\n· Corregidos los cortes del suelo en Escarcha y Piedragris.\n· Vallas, plantas y rocas chocan donde se ven.\n· Mejor aspecto de las decoraciones, sin sombras extrañas.\n· La primera vez, el mapa tarda unos minutos en completarse mientras juegas.",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798537013262/"
 }
