@@ -1,12 +1,12 @@
 {
- "build": 1798555880378,
- "juego": "1.1.112",
- "fecha": "2026-12-29T14:51:20.378Z",
+ "build": 1798581495473,
+ "juego": "1.1.113",
+ "fecha": "2026-12-29T21:58:15.473Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "b150411709f5fda6c551f32d67d7c2b968dad21bee54bad8cca94c3145c66309",
-   "len": 239200628
+   "sha": "050baa3aa4cc5fc41fa6c1cca8515ec3c9c07df303bb572f22769ad6628e2bd7",
+   "len": 243972418
   },
   {
    "n": "logo.png",
@@ -27,9 +27,9 @@
   "cuantas": 7256
  },
  "servidor": {
-  "sha": "b38664316aa153db15c12632ef8509a86f05d19ecbdb7b2c7a01a7da51159bbf",
+  "sha": "bf216132be078738a37a6eac3ab2e9a34359758895a56c6258916291cc80a500",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "¡Nueva actualización, aventureros!\n\n# 🌊 UN MAR DE VERDAD\n· Agua totalmente nueva en todo el mundo: oleaje vivo y espuma en las playas.\n· También en el minimapa y en el mapa grande.\n\n# ⛵ TRES BARCAS NUEVAS\n· Barca de remos, canoa con cabeza de águila y balsa con calavera, a la venta en todos los barqueros por 100.000 de oro.\n· Cada una es un objeto de tu mochila con su propio aspecto: se puede vender, cambiar o regalar.\n· Si llevas varias, doble clic en la que quieras usar. Los demás jugadores ven la tuya.\n· Todas van igual de rápido: solo cambia su aspecto.\n· Tu personaje navega sentado, y la barca se mece con las olas y deja estela.\n\n# 🛠 A TENER EN CUENTA\n· Esta actualización pesa más de lo normal. Si al principio ves a tu personaje de pie en la barca, espera unos minutos o vuelve a abrir el juego.",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798555880378/"
+ "notas": "# PUERTOS NUEVOS EN LAS CUATRO CIUDADES\n- Aurelia, Libertas, Cenizal y Xegaz estrenan un gran muelle por el que se puede pasear, con pantalanes, barcos, faroles y cajas.\n- Las olas rompen contra los muros y los postes de los muelles.\n- Bordillo de piedra en toda la costa y en las aceras de las ciudades.\n# OBJETOS EN EL SUELO\n- Lo que tiras al suelo ya no se pierde si se corta un momento la conexión, cambias de personaje o cierras el juego: lo ven todos los jugadores hasta que alguien lo coge o pasan 5 minutos.",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798581495473/"
 }
