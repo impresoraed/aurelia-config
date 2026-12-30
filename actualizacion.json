@@ -1,27 +1,27 @@
 {
- "build": 1798656910984,
- "juego": "1.1.115",
- "fecha": "2026-12-30T18:55:10.984Z",
+ "build": 1798666254965,
+ "juego": "1.1.116",
+ "fecha": "2026-12-30T21:30:54.965Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "4daea8bde675b8202e62762b93b671a0a68dfbd6f0853939bcdee12a31873d7a",
-   "len": 18066001
+   "sha": "758e9fcaf61170c4882c2a229286a65003a5063f94f8535691fc19841b800c97",
+   "len": 18127092
   },
   {
    "n": "imagenes.pak",
-   "sha": "00270064421d964c57edc9500adf2e075042dc730c73e91e5e9f82e8b4abd69a",
-   "len": 170656970
+   "sha": "c962aca6fa7bc21d2e26a52788b843f1ff513af641be67c318e14aeb37d73e72",
+   "len": 173286592
   },
   {
    "n": "mapa_mundo.webp",
-   "sha": "cf3fd6bcaac18e651e973e8c46e6bd3863153c193172db95fa6fd6d2a8bf14e7",
-   "len": 4362472
+   "sha": "177800b5e9b59ffd38efa437098626f4cc84260d76db30ee081e57e2d48de0d0",
+   "len": 4635866
   },
   {
    "n": "planos.pak",
-   "sha": "14f206f64a260aea3480790e897b0aa36a8ffb7a1ab23747dd8d11d7c65cc3e6",
-   "len": 62400258
+   "sha": "9035e1a68965026041187473ceb245598b3972d32fc405afa2ad877961508357",
+   "len": 62416262
   },
   {
    "n": "logo.png",
@@ -42,9 +42,9 @@
   "cuantas": 7256
  },
  "servidor": {
-  "sha": "6308294e0bba2d87df051eaae62687821f5f30a9d12454ae2169790c4f5a4e7c",
+  "sha": "fc0dbfdc305793a86ce5eb80e5d0d70f5c758bf7014ad3c71261fe8dbbc82b5b",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798656910984/"
+ "notas": "# EXPERIENCIA EN GRUPO\n- La experiencia se reparte siempre a partes iguales entre los del grupo que estén vivos y cerca, dé quien dé el último golpe.\n- Si a uno se le corta la conexión, conserva su sitio en el grupo durante 5 minutos.\n# REVIVIR EN EL SITIO\n- Al pulsar «Revivir aquí» tienes un escudo de 5 segundos: nadie puede hacerte daño mientras recoges tus cosas.\n# MURALLAS\n- Murallas nuevas en Aurelia y Libertas, con tejado a dos aguas y pared por dentro y por fuera.\n# ORO\n- El oro del suelo tiene dibujo nuevo: de unas monedas sueltas a una bolsa llena, según la cantidad.\n# CUEVAS\n- Al salir de una cueva hay que esperar 3 segundos para volver a entrar.",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798666254965/"
 }
