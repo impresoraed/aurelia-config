@@ -1,7 +1,7 @@
 {
- "build": 1798628325286,
+ "build": 1798656910984,
  "juego": "1.1.115",
- "fecha": "2026-12-30T10:58:45.286Z",
+ "fecha": "2026-12-30T18:55:10.984Z",
  "archivos": [
   {
    "n": "index.html",
@@ -42,9 +42,9 @@
   "cuantas": 7256
  },
  "servidor": {
-  "sha": "bf216132be078738a37a6eac3ab2e9a34359758895a56c6258916291cc80a500",
+  "sha": "6308294e0bba2d87df051eaae62687821f5f30a9d12454ae2169790c4f5a4e7c",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "# MÁS VELOCIDAD\n- Todos los personajes se mueven un 15 % más rápido. La velocidad de ataque no cambia.\n# MUELLES EN LOS PUEBLOS\n- Los pueblos con barquero tienen su propio muelle de madera, por el que se puede caminar, con las olas batiendo contra los postes.\n- Barqueros nuevos en Cruce Sur y Valdorada.\n# PUEBLOS Y CAMINOS\n- Maestro de hechizos en los siete pueblos.\n- Carteles de dirección en los cruces de caminos y carteles de entrada nuevos en Pozoseco y Valdorada.\n# CUEVAS\n- Tres entradas han cambiado de sitio: Caverna Helada, Abismo Mágico y Guarida Caníbal. Míralas en el mapa grande.\n# MAPA\n- El plano de cada parcela (doble clic en el mapa grande) se abre al instante.\n- Los objetos del suelo enseñan su icono entero.\n- Menos hierbajos al pie de árboles y rocas.",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798628325286/"
+ "notas": "",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798656910984/"
 }
