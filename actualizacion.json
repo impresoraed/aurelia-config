@@ -1,22 +1,27 @@
 {
- "build": 1798622190705,
- "juego": "1.1.114",
- "fecha": "2026-12-30T09:16:30.705Z",
+ "build": 1798628325286,
+ "juego": "1.1.115",
+ "fecha": "2026-12-30T10:58:45.286Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "4f1936de1c287ebf60846bda93a3492c64dd5e1afca7221357a579ac74e69f5a",
-   "len": 18035356
+   "sha": "4daea8bde675b8202e62762b93b671a0a68dfbd6f0853939bcdee12a31873d7a",
+   "len": 18066001
   },
   {
    "n": "imagenes.pak",
-   "sha": "eaddda19692f83e688f9f51a05e8a6ee35aa1aff5f9c086b6e3cc532f73200e8",
-   "len": 169593238
+   "sha": "00270064421d964c57edc9500adf2e075042dc730c73e91e5e9f82e8b4abd69a",
+   "len": 170656970
   },
   {
    "n": "mapa_mundo.webp",
-   "sha": "483139dff66aad99339aeef1b1d1fc88c8cf3de82d2c6232255e3c1e6699bde1",
-   "len": 4359122
+   "sha": "cf3fd6bcaac18e651e973e8c46e6bd3863153c193172db95fa6fd6d2a8bf14e7",
+   "len": 4362472
+  },
+  {
+   "n": "planos.pak",
+   "sha": "14f206f64a260aea3480790e897b0aa36a8ffb7a1ab23747dd8d11d7c65cc3e6",
+   "len": 62400258
   },
   {
    "n": "logo.png",
@@ -40,6 +45,6 @@
   "sha": "bf216132be078738a37a6eac3ab2e9a34359758895a56c6258916291cc80a500",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "# JUEGO MUCHO MÁS FLUIDO\n- El mapa grande y el minimapa llegan ya hechos: se ven desde el primer segundo y el juego ya no los dibuja mientras juegas (era lo que causaba los tirones después de cada actualización).\n- Las imágenes se cargan antes de entrar y el juego gasta bastante menos memoria.\n# RECOGER DEL SUELO\n- La tecla de recoger coge solo el objeto que tienes más cerca, no todos los de alrededor.",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798622190705/"
+ "notas": "# MÁS VELOCIDAD\n- Todos los personajes se mueven un 15 % más rápido. La velocidad de ataque no cambia.\n# MUELLES EN LOS PUEBLOS\n- Los pueblos con barquero tienen su propio muelle de madera, por el que se puede caminar, con las olas batiendo contra los postes.\n- Barqueros nuevos en Cruce Sur y Valdorada.\n# PUEBLOS Y CAMINOS\n- Maestro de hechizos en los siete pueblos.\n- Carteles de dirección en los cruces de caminos y carteles de entrada nuevos en Pozoseco y Valdorada.\n# CUEVAS\n- Tres entradas han cambiado de sitio: Caverna Helada, Abismo Mágico y Guarida Caníbal. Míralas en el mapa grande.\n# MAPA\n- El plano de cada parcela (doble clic en el mapa grande) se abre al instante.\n- Los objetos del suelo enseñan su icono entero.\n- Menos hierbajos al pie de árboles y rocas.",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798628325286/"
 }
