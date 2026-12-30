@@ -1,12 +1,22 @@
 {
- "build": 1798581495473,
- "juego": "1.1.113",
- "fecha": "2026-12-29T21:58:15.473Z",
+ "build": 1798622190705,
+ "juego": "1.1.114",
+ "fecha": "2026-12-30T09:16:30.705Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "050baa3aa4cc5fc41fa6c1cca8515ec3c9c07df303bb572f22769ad6628e2bd7",
-   "len": 243972418
+   "sha": "4f1936de1c287ebf60846bda93a3492c64dd5e1afca7221357a579ac74e69f5a",
+   "len": 18035356
+  },
+  {
+   "n": "imagenes.pak",
+   "sha": "eaddda19692f83e688f9f51a05e8a6ee35aa1aff5f9c086b6e3cc532f73200e8",
+   "len": 169593238
+  },
+  {
+   "n": "mapa_mundo.webp",
+   "sha": "483139dff66aad99339aeef1b1d1fc88c8cf3de82d2c6232255e3c1e6699bde1",
+   "len": 4359122
   },
   {
    "n": "logo.png",
@@ -30,6 +40,6 @@
   "sha": "bf216132be078738a37a6eac3ab2e9a34359758895a56c6258916291cc80a500",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "# PUERTOS NUEVOS EN LAS CUATRO CIUDADES\n- Aurelia, Libertas, Cenizal y Xegaz estrenan un gran muelle por el que se puede pasear, con pantalanes, barcos, faroles y cajas.\n- Las olas rompen contra los muros y los postes de los muelles.\n- Bordillo de piedra en toda la costa y en las aceras de las ciudades.\n# OBJETOS EN EL SUELO\n- Lo que tiras al suelo ya no se pierde si se corta un momento la conexión, cambias de personaje o cierras el juego: lo ven todos los jugadores hasta que alguien lo coge o pasan 5 minutos.",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798581495473/"
+ "notas": "# JUEGO MUCHO MÁS FLUIDO\n- El mapa grande y el minimapa llegan ya hechos: se ven desde el primer segundo y el juego ya no los dibuja mientras juegas (era lo que causaba los tirones después de cada actualización).\n- Las imágenes se cargan antes de entrar y el juego gasta bastante menos memoria.\n# RECOGER DEL SUELO\n- La tecla de recoger coge solo el objeto que tienes más cerca, no todos los de alrededor.",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798622190705/"
 }
