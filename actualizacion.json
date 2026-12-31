@@ -1,12 +1,12 @@
 {
- "build": 1798744456179,
- "juego": "1.1.120",
- "fecha": "2026-12-31T19:14:16.179Z",
+ "build": 1798745776112,
+ "juego": "1.1.121",
+ "fecha": "2026-12-31T19:36:16.112Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "c12eba7576d82a310edc88153ed015ae1a8035502fbcc217b330ce03d2bf319a",
-   "len": 19586231
+   "sha": "9bd202f65561aee9d32558e2ece943e9b86e74b6a9bca9800dbac02d7d3b5857",
+   "len": 19587690
   },
   {
    "n": "imagenes.pak",
@@ -45,6 +45,6 @@
   "sha": "51f9a2fcf804f10bd898f296f55d79d0684e3b767148f0dafafded4334fcbc5a",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "# RANGOS DE FACCIÓN\nSi eres élite de tu facción, cada 100 personajes matados subes de rango, hasta 16 rangos y 2.300 muertes.\nCada facción tiene los suyos: Sagrada (Imperio), Milicia (República) y Caótica (Renegados).\nTu rango sale cuando alguien te clica. Todos los rangos, en Más → Información → Rangos.\n\n# ARREGLOS\nEl Castigador sale en el mapa donde está de verdad, igual para todos los jugadores.\nLa entrada de Gusaneras ya no baja los FPS.\nAhora ves bien los hechizos que lanzan otros jugadores, también el Escudo divino.\nLa esfera del Escudo divino baja un poco y tapa mejor las piernas.",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798744456179/"
+ "notas": "# MÁS FLUIDEZ\n- Arreglados los parones al encontrarte por primera vez con los bichos nuevos, sobre todo en portátiles y ordenadores lentos.",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798745776112/"
 }
