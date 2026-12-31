@@ -1,27 +1,27 @@
 {
- "build": 1798728733241,
- "juego": "1.1.118",
- "fecha": "2026-12-31T14:52:13.241Z",
+ "build": 1798739263035,
+ "juego": "1.1.119",
+ "fecha": "2026-12-31T17:47:43.035Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "9da18d3b1fa4e7165a165ca12db09151be8a587dfa29c4ffdd6764aea1e805c4",
-   "len": 18617990
+   "sha": "bd4fca501fa7ab49196ed77535cc0a8421a63dee79cff865776abe007f273148",
+   "len": 19582465
   },
   {
    "n": "imagenes.pak",
-   "sha": "16b0c575fe8404d21548d057cf957ad2e213fd4ad8b4a17525cba9326f45fcef",
-   "len": 233179044
+   "sha": "ac250c58509d1ccc61ffa6776a87225f8a89b2fe0d30d32d5fa13a33550b2fa9",
+   "len": 308845198
   },
   {
    "n": "mapa_mundo.webp",
-   "sha": "68829d07ddd7968a2614d7cfe0f653b4103688ca0edf26fea11da4a973922109",
-   "len": 4949378
+   "sha": "eadb1372c4e288cf8e3ee78b5d92ef780e7ca75e0bc7b5533bbe00712fc21f55",
+   "len": 4965988
   },
   {
    "n": "planos.pak",
-   "sha": "494720440f5bf40edd6f0ee9a66111cd05c9752775e0ed1b7df0269db4253673",
-   "len": 65550792
+   "sha": "42f9b2eda1321f561ccb4b90857fc8ff282f92cca9980678f7ea95846b556440",
+   "len": 65551208
   },
   {
    "n": "logo.png",
@@ -45,6 +45,6 @@
   "sha": "51f9a2fcf804f10bd898f296f55d79d0684e3b767148f0dafafded4334fcbc5a",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "# ÁRBOLES NUEVOS\n- Árboles nuevos en prados, sabana y bosque mágico: acacias, baobabs, sauces, pinos y muchos más. La sabana queda más despejada.\n- Al talar, el árbol cruje, cae hacia un lado, golpea el suelo y suelta sus hojas. Queda el tocón, y vuelve a crecer.\n# OFICIOS Y RECURSOS\n- Hacha, pico y tijeras se ven en la mano mientras trabajas. También puedes llevarlos puestos con doble clic.\n- Raíces rojas y azules repartidas por el mundo: 2 raíces dan 5 pociones.\n- Nuevos dibujos para maderas, minerales, lingotes y raíces.\n# TRATANTE\n- En las plazas de las cuatro ciudades hay un tratante que cambia madera, pieles y raíces por armas, armaduras y pociones.\n# EXPERIENCIA Y ORO\n- Subir del nivel 1 al 25 cuesta un 40 % menos, y del 26 al 29 también se nota.\n- El oro cae siempre al suelo. En grupo se reparte: un montón igual a los pies de cada uno.\n# ACTUALIZACIONES\n- A partir de la próxima, el juego avisa a todos a la vez con una cuenta atrás.",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798728733241/"
+ "notas": "# BICHOS NUEVOS POR TODO EL MUNDO\n- Goblins, esqueletos, orcos, ogros, brujos y arañas estrenan dibujo y movimientos: andan, corren y pegan de verdad.\n- 25 criaturas renovadas, del goblin común al gigante de piedra. Mismo nivel, misma vida y mismo botín de siempre.\n- Todos rondan ahora la altura de tu personaje; goblins y esqueletos, un poco más pequeños.",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798739263035/"
 }
