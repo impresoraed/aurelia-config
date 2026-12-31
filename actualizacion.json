@@ -1,12 +1,12 @@
 {
- "build": 1798739263035,
- "juego": "1.1.119",
- "fecha": "2026-12-31T17:47:43.035Z",
+ "build": 1798744456179,
+ "juego": "1.1.120",
+ "fecha": "2026-12-31T19:14:16.179Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "bd4fca501fa7ab49196ed77535cc0a8421a63dee79cff865776abe007f273148",
-   "len": 19582465
+   "sha": "c12eba7576d82a310edc88153ed015ae1a8035502fbcc217b330ce03d2bf319a",
+   "len": 19586231
   },
   {
    "n": "imagenes.pak",
@@ -45,6 +45,6 @@
   "sha": "51f9a2fcf804f10bd898f296f55d79d0684e3b767148f0dafafded4334fcbc5a",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "# BICHOS NUEVOS POR TODO EL MUNDO\n- Goblins, esqueletos, orcos, ogros, brujos y arañas estrenan dibujo y movimientos: andan, corren y pegan de verdad.\n- 25 criaturas renovadas, del goblin común al gigante de piedra. Mismo nivel, misma vida y mismo botín de siempre.\n- Todos rondan ahora la altura de tu personaje; goblins y esqueletos, un poco más pequeños.",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798739263035/"
+ "notas": "# RANGOS DE FACCIÓN\nSi eres élite de tu facción, cada 100 personajes matados subes de rango, hasta 16 rangos y 2.300 muertes.\nCada facción tiene los suyos: Sagrada (Imperio), Milicia (República) y Caótica (Renegados).\nTu rango sale cuando alguien te clica. Todos los rangos, en Más → Información → Rangos.\n\n# ARREGLOS\nEl Castigador sale en el mapa donde está de verdad, igual para todos los jugadores.\nLa entrada de Gusaneras ya no baja los FPS.\nAhora ves bien los hechizos que lanzan otros jugadores, también el Escudo divino.\nLa esfera del Escudo divino baja un poco y tapa mejor las piernas.",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798744456179/"
 }
