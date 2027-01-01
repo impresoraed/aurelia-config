@@ -1,12 +1,12 @@
 {
- "build": 1798745776112,
- "juego": "1.1.121",
- "fecha": "2026-12-31T19:36:16.112Z",
+ "build": 1798807682960,
+ "juego": "1.1.122",
+ "fecha": "2027-01-01T12:48:02.960Z",
  "archivos": [
   {
    "n": "index.html",
-   "sha": "9bd202f65561aee9d32558e2ece943e9b86e74b6a9bca9800dbac02d7d3b5857",
-   "len": 19587690
+   "sha": "6686440ea21051f0d6b0f59eb9f04f0cea67c60b88ece8da4dcc53ae82a6cba9",
+   "len": 19588598
   },
   {
    "n": "imagenes.pak",
@@ -45,6 +45,6 @@
   "sha": "51f9a2fcf804f10bd898f296f55d79d0684e3b767148f0dafafded4334fcbc5a",
   "ws": "6e0cb5d95918ec8fa74bccfb5b78f723f7113f3bd6c6a71164f4ba373af495a0"
  },
- "notas": "# MÁS FLUIDEZ\n- Arreglados los parones al encontrarte por primera vez con los bichos nuevos, sobre todo en portátiles y ordenadores lentos.",
- "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798745776112/"
+ "notas": "¡Nueva actualización, aventureros!\n\n# ⚔ CAMBIOS EN LAS CRIATURAS\nHemos ajustado algunas criaturas para que los combates estén más equilibrados:\n· Caudillo orco: ajustes de equilibrio.\n· Nigromante: ajustes de equilibrio.\n· Rey esqueleto: ajustes de equilibrio.\n· Gigante de piedra: ajustes de equilibrio.\n· Araña gigante: ajustes de equilibrio.\n· Oso pardo: ajustes de equilibrio.\n· Oso de las dunas: ajustes de equilibrio.\n· Oso lunar: ajustes de equilibrio.\n· Oso polar: ajustes de equilibrio.\n· Ogro cavernario: ajustes de equilibrio.\n· Ent ancestral: ajustes de equilibrio.\n· Ogro de guerra: ajustes de equilibrio.\n· Brujo oscuro: ajustes de equilibrio.\n· Brujo de escarcha: ajustes de equilibrio.\n· Hechicera sombría: ajustes de equilibrio.\n· Brujo de sangre: ajustes de equilibrio.\n· Goblin: ajustes de equilibrio.\n· Goblin explorador: ajustes de equilibrio.\n· Goblin bruto: ajustes de equilibrio.\n· Goblin chamán: ajustes de equilibrio.\n· Duende lunar: ajustes de equilibrio.\n· Goblin: ajustes de equilibrio.\n· Goblin bruto: ajustes de equilibrio.\n· Goblin chamán: ajustes de equilibrio.\n· Goblin explorador: ajustes de equilibrio.\n· Esqueleto: ajustes de equilibrio.\n· Esqueleto lancero: ajustes de equilibrio.\n· Esqueleto arquero: ajustes de equilibrio.\n· Esqueleto guerrero: ajustes de equilibrio.\n· Esqueleto minero: ajustes de equilibrio.\n· Esqueleto mago: ajustes de equilibrio.\n· Esqueleto bruto: ajustes de equilibrio.\n· Orco: ajustes de equilibrio.\n· Orco saqueador: ajustes de equilibrio.\n· Orco curtido: ajustes de equilibrio.\n· Araña tejedora: ajustes de equilibrio.\n· Araña venenosa: ajustes de equilibrio.\n· Araña de ceniza: ajustes de equilibrio.\n¡A por ellos!\n\n¡Nos vemos en Aurelia!",
+ "url": "https://github.com/impresoraed/aurelia-config/releases/download/act-1798807682960/"
 }
